@@ -179,3 +179,20 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+data/
+*.pt
+*.pth
+venv/
+.venv/
+# Coursework dataset (not redistributable)
+propaganda_train.tsv
+propaganda_val.tsv
+# Trained models / checkpoints (too large for GitHub)
+*.bin
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.h5
+*.pkl
+checkpoint-*/

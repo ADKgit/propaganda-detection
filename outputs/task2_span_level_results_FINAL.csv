@@ -1,0 +1,2 @@
+Model,Gold span count,Predicted span count,Span Precision,Span Recall,Span F1
+"Approach 2: DistilBERT BIO token classifier, capped weight=10",309,1461,0.004983980064079744,0.045307443365695796,0.008980115458627326

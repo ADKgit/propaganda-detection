@@ -1,0 +1,21 @@
+Task 2 Approach 2 - span-level seqeval results
+Gold span count:      309
+Predicted span count: 1461
+Span Precision:      0.0050
+Span Recall:         0.0453
+Span F1:             0.0090
+
+                           precision    recall  f1-score   support
+
+ appeal_to_fear_prejudice       0.00      0.05      0.01        43
+causal_oversimplification       0.00      0.03      0.00        35
+                    doubt       0.01      0.09      0.01        43
+exaggeration,minimisation       0.01      0.07      0.01        30
+              flag_waving       0.00      0.02      0.01        45
+          loaded_language       0.01      0.03      0.01        39
+    name_calling,labeling       0.01      0.03      0.01        34
+               repetition       0.01      0.05      0.01        40
+
+                micro avg       0.00      0.05      0.01       309
+                macro avg       0.01      0.05      0.01       309
+             weighted avg       0.01      0.05      0.01       309

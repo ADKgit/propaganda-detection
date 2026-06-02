@@ -1,0 +1,2 @@
+Model,Span Precision,Span Recall,Span F1,Evaluation type
+"Approach 2: DistilBERT BIO token classifier, capped weight=10",0.004983980064079744,0.045307443365695796,0.008980115458627326,span-level seqeval
